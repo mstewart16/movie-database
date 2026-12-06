@@ -1,7 +1,7 @@
 # Movie Database
 
 A relational database for tracking movies, directors, actors, genres, and user reviews.
-Built with SQLite for [Course Name] — [Your Name], [Semester].
+Built with SQLite for CSCE 4350 — Matthew Stewart, Fall 2026.
 
 ## Tables
 | Table | Purpose |
